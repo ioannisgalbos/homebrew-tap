@@ -8,6 +8,13 @@ Homebrew tap for [tidy-ep](https://github.com/ioannisgalbos/tidy-ep), a music co
 brew install --cask ioannisgalbos/tap/tidy-ep
 ```
 
+On newer Homebrew versions that require trusting third-party taps first, run:
+
+```sh
+brew trust ioannisgalbos/tap
+brew install --cask ioannisgalbos/tap/tidy-ep
+```
+
 ## Upgrade
 
 ```sh
